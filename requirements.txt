@@ -1,0 +1,16 @@
+# Core data handling
+pandas==2.2.2
+numpy==1.26.4
+
+# Text embeddings and clustering (Stage 1)
+sentence-transformers==3.0.1
+scikit-learn==1.5.1
+keybert==0.8.5
+
+# Sarcasm classifier (Stage 2)
+transformers==4.44.2
+torch==2.4.0
+datasets==2.20.0
+
+# Utilities
+python-dotenv==1.0.1

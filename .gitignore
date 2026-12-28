@@ -1,0 +1,17 @@
+# Secrets - never commit keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large or downloaded data (keep the scripts, not the raw files)
+data/raw/
+model/*.bin
+model/*.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db
